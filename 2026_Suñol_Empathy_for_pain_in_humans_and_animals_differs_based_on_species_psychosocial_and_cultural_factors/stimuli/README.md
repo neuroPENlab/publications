@@ -16,7 +16,7 @@ The 36 images of the Cross-Species Pain Empathy Task (Figure 1 of the article): 
 
 ## Sources and reuse
 
-The images were cropped and resized from the originals. `farmed_pain_02` and `farmed_pain_06` are two different crops of the same photograph.
+The images were cropped and resized from the originals.
 
 | Source | Images | Terms |
 |---|---|---|
