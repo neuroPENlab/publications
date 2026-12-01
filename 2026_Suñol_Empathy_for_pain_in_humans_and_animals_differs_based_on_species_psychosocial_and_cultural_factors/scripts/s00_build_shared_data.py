@@ -14,7 +14,7 @@ __institution__ = "University of Barcelona"
 #    so their time_animal_pain is missing, as in LMEM 2).
 # 2. Psychosocial data, N = 354: only the variables of Table 1 and the CCA, before mean
 #    imputation (load_psychosocial() in cspet_functions.py imputes them again).
-# 3. Stimuli: the 36 images renamed by category, with their original id, position in the two
+# 3. Stimuli: the 36 task images renamed by category, with their position in the two
 #    presentation orders and source.
 # 4. Trial-level ratings, N = 407: perceived pain and time for each image (used in s05).
 #
@@ -52,9 +52,8 @@ PSY_VARS = ['age_rec', 'gender_rec', 'ethnicity_groups', 'political_orient_rec',
             'aas_total', 'ss_total', 'sdo_total']
 NOT_IMPUTED = ['gender_rec', 'ethnicity_groups']   # left missing in the original analysis
 
-# Image source, from the original file names of the piloted images (Pilots.zip,
-# RedCap_Image_Order/All_original_order). Image 35 (AM_Low_Pet_Cat_1) is a crop of WAM28953.
-# The originals of ids 51-55 (added in the second pilot) were not kept.
+# Source of each image (keys = original image ids), from the original file names.
+# Image 35 is a crop of WAM28953. The original files of images 51, 52, 54 and 55 were not kept.
 SOURCE = {1: 'EPSS-limb (Arm_58.1)', 3: 'DIRTI (1198, neutral)', 4: 'EPSS-limb (Hand_49.1)',
           6: 'DIRTI (1195, neutral)', 7: 'Adobe Stock (517522636)', 8: 'WeAnimalsMedia (WAM10209)',
           9: 'WeAnimalsMedia (WAM29894)', 10: 'WeAnimalsMedia (WAM9138)', 12: 'WeAnimalsMedia (WAM24717)',
@@ -156,7 +155,7 @@ stim.insert(0, 'file', stim['species'] + '_' + stim['condition'] + '_' + stim['n
 stim = stim.drop(columns='n')
 for _, r in stim.iterrows():
     shutil.copy2(f"{IMG_ORDER1}/{r['position_order1']}_{r['image_id']}.png", f"{STIM_DIR}/images/{r['file']}")
-stim.to_csv(STIM_DIR + '/stimuli_list.csv', index=False)
+stim.drop(columns='image_id').to_csv(STIM_DIR + '/stimuli_list.csv', index=False)   # ids are internal
 print(stim.to_string(index=False))
 
 # ---- 4. trial-level ratings, N = 407 ------------------------------------------------

@@ -1,37 +1,37 @@
-file,image_id,design_code,species,condition,pain_level,position_order1,position_order2,source
-human_pain_01.png,13,H_LP_1,human,pain,low,24,12,DIRTI (1167)
-human_pain_02.png,16,H_LP_2,human,pain,low,18,4,DIRTI (1157)
-human_pain_03.png,17,H_LP_3,human,pain,low,12,25,DIRTI (1161)
-human_pain_04.png,18,H_LP_4,human,pain,low,7,21,DIRTI (1179)
-human_pain_05.png,22,H_HP_1,human,pain,high,21,9,EPSS-limb (67.2)
-human_pain_06.png,24,H_HP_2,human,pain,high,27,2,OASIS (Injury 1)
-human_pain_07.png,27,H_HP_3,human,pain,high,10,35,OASIS (Injury 3)
-human_pain_08.png,28,H_HP_4,human,pain,high,4,18,DIRTI (1181)
-human_nopain_01.png,1,H_NP_1,human,nopain,none,1,32,EPSS-limb (Arm_58.1)
-human_nopain_02.png,3,H_NP_2,human,nopain,none,34,23,"DIRTI (1198, neutral)"
-human_nopain_03.png,4,H_NP_3,human,nopain,none,25,6,EPSS-limb (Hand_49.1)
-human_nopain_04.png,6,H_NP_4,human,nopain,none,16,14,"DIRTI (1195, neutral)"
-pet_pain_01.png,32,P_LP_1,pet,pain,low,11,8,Adobe Stock (108727100)
-pet_pain_02.png,34,P_LP_2,pet,pain,low,15,19,Adobe Stock (427916424)
-pet_pain_03.png,35,P_LP_3,pet,pain,low,33,1,WeAnimalsMedia (WAM28953)
-pet_pain_04.png,36,P_LP_4,pet,pain,low,8,31,WeAnimalsMedia (WAM22455)
-pet_pain_05.png,41,P_HP_1,pet,pain,high,6,16,Adobe Stock (207789336)
-pet_pain_06.png,42,P_HP_2,pet,pain,high,26,13,Adobe Stock (247143187)
-pet_pain_07.png,43,P_HP_3,pet,pain,high,17,29,Adobe Stock (250197411)
-pet_pain_08.png,44,P_HP_4,pet,pain,high,29,5,Adobe Stock (272139958)
-pet_nopain_01.png,7,P_NP_1,pet,nopain,none,31,27,Adobe Stock (517522636)
-pet_nopain_02.png,8,P_NP_2,pet,nopain,none,22,10,WeAnimalsMedia (WAM10209)
-pet_nopain_03.png,9,P_NP_3,pet,nopain,none,3,20,WeAnimalsMedia (WAM29894)
-pet_nopain_04.png,51,P_NP_4,pet,nopain,none,13,34,not recorded
-farmed_pain_01.png,37,F_LP_1,farmed,pain,low,20,28,WeAnimalsMedia (WAM4232)
-farmed_pain_02.png,38,F_LP_2,farmed,pain,low,30,26,WeAnimalsMedia (WAM4277)
-farmed_pain_03.png,39,F_LP_3,farmed,pain,low,2,11,WeAnimalsMedia (WAM7838)
-farmed_pain_04.png,52,F_LP_4,farmed,pain,low,36,15,not recorded
-farmed_pain_05.png,46,F_HP_1,farmed,pain,high,32,24,Adobe Stock (372242808)
-farmed_pain_06.png,47,F_HP_2,farmed,pain,high,14,7,WeAnimalsMedia (WAM4277)
-farmed_pain_07.png,49,F_HP_3,farmed,pain,high,23,33,WeAnimalsMedia (WAM26212)
-farmed_pain_08.png,50,F_HP_4,farmed,pain,high,35,22,WeAnimalsMedia (WAM28317)
-farmed_nopain_01.png,10,F_NP_1,farmed,nopain,none,19,17,WeAnimalsMedia (WAM9138)
-farmed_nopain_02.png,12,F_NP_2,farmed,nopain,none,9,3,WeAnimalsMedia (WAM24717)
-farmed_nopain_03.png,54,F_NP_3,farmed,nopain,none,28,30,not recorded
-farmed_nopain_04.png,55,F_NP_4,farmed,nopain,none,5,36,not recorded
+file,design_code,species,condition,pain_level,position_order1,position_order2,source
+human_pain_01.png,H_LP_1,human,pain,low,24,12,DIRTI (1167)
+human_pain_02.png,H_LP_2,human,pain,low,18,4,DIRTI (1157)
+human_pain_03.png,H_LP_3,human,pain,low,12,25,DIRTI (1161)
+human_pain_04.png,H_LP_4,human,pain,low,7,21,DIRTI (1179)
+human_pain_05.png,H_HP_1,human,pain,high,21,9,EPSS-limb (67.2)
+human_pain_06.png,H_HP_2,human,pain,high,27,2,OASIS (Injury 1)
+human_pain_07.png,H_HP_3,human,pain,high,10,35,OASIS (Injury 3)
+human_pain_08.png,H_HP_4,human,pain,high,4,18,DIRTI (1181)
+human_nopain_01.png,H_NP_1,human,nopain,none,1,32,EPSS-limb (Arm_58.1)
+human_nopain_02.png,H_NP_2,human,nopain,none,34,23,"DIRTI (1198, neutral)"
+human_nopain_03.png,H_NP_3,human,nopain,none,25,6,EPSS-limb (Hand_49.1)
+human_nopain_04.png,H_NP_4,human,nopain,none,16,14,"DIRTI (1195, neutral)"
+pet_pain_01.png,P_LP_1,pet,pain,low,11,8,Adobe Stock (108727100)
+pet_pain_02.png,P_LP_2,pet,pain,low,15,19,Adobe Stock (427916424)
+pet_pain_03.png,P_LP_3,pet,pain,low,33,1,WeAnimalsMedia (WAM28953)
+pet_pain_04.png,P_LP_4,pet,pain,low,8,31,WeAnimalsMedia (WAM22455)
+pet_pain_05.png,P_HP_1,pet,pain,high,6,16,Adobe Stock (207789336)
+pet_pain_06.png,P_HP_2,pet,pain,high,26,13,Adobe Stock (247143187)
+pet_pain_07.png,P_HP_3,pet,pain,high,17,29,Adobe Stock (250197411)
+pet_pain_08.png,P_HP_4,pet,pain,high,29,5,Adobe Stock (272139958)
+pet_nopain_01.png,P_NP_1,pet,nopain,none,31,27,Adobe Stock (517522636)
+pet_nopain_02.png,P_NP_2,pet,nopain,none,22,10,WeAnimalsMedia (WAM10209)
+pet_nopain_03.png,P_NP_3,pet,nopain,none,3,20,WeAnimalsMedia (WAM29894)
+pet_nopain_04.png,P_NP_4,pet,nopain,none,13,34,not recorded
+farmed_pain_01.png,F_LP_1,farmed,pain,low,20,28,WeAnimalsMedia (WAM4232)
+farmed_pain_02.png,F_LP_2,farmed,pain,low,30,26,WeAnimalsMedia (WAM4277)
+farmed_pain_03.png,F_LP_3,farmed,pain,low,2,11,WeAnimalsMedia (WAM7838)
+farmed_pain_04.png,F_LP_4,farmed,pain,low,36,15,not recorded
+farmed_pain_05.png,F_HP_1,farmed,pain,high,32,24,Adobe Stock (372242808)
+farmed_pain_06.png,F_HP_2,farmed,pain,high,14,7,WeAnimalsMedia (WAM4277)
+farmed_pain_07.png,F_HP_3,farmed,pain,high,23,33,WeAnimalsMedia (WAM26212)
+farmed_pain_08.png,F_HP_4,farmed,pain,high,35,22,WeAnimalsMedia (WAM28317)
+farmed_nopain_01.png,F_NP_1,farmed,nopain,none,19,17,WeAnimalsMedia (WAM9138)
+farmed_nopain_02.png,F_NP_2,farmed,nopain,none,9,3,WeAnimalsMedia (WAM24717)
+farmed_nopain_03.png,F_NP_3,farmed,nopain,none,28,30,not recorded
+farmed_nopain_04.png,F_NP_4,farmed,nopain,none,5,36,not recorded

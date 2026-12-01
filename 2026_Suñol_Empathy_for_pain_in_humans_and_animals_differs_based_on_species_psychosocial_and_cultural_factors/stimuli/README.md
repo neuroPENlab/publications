@@ -7,7 +7,6 @@ The 36 images of the Cross-Species Pain Empathy Task (Figure 1 of the article): 
 | Column | Content |
 |---|---|
 | `file` | file name, `<species>_<condition>_<nn>.png` |
-| `image_id` | id of the image in the piloted pool |
 | `design_code` | code used in the original data: species (`H` human, `P` pet, `F` farmed) _ pain level (`NP` no pain, `LP` low pain, `HP` high pain) _ number |
 | `species` | human, pet, farmed |
 | `condition` | nopain, pain (low and high pain are analysed together as pain in the article) |
@@ -17,7 +16,7 @@ The 36 images of the Cross-Species Pain Empathy Task (Figure 1 of the article): 
 
 ## Sources and reuse
 
-The images were cropped and resized from the originals. Images 38 and 47 are two different crops of the same photograph.
+The images were cropped and resized from the originals. `farmed_pain_02` and `farmed_pain_06` are two different crops of the same photograph.
 
 | Source | Images | Terms |
 |---|---|---|
