@@ -1,0 +1,9 @@
+# outputs of the scripts
+results/
+
+# the images are shared on OSF (https://osf.io/hqkv5/), see stimuli/README.md
+stimuli/images/
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
